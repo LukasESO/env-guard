@@ -1,8 +1,6 @@
 # env-guard
 
 [![CI](https://github.com/LukasESO/env-guard/actions/workflows/ci.yml/badge.svg)](https://github.com/LukasESO/env-guard/actions/workflows/ci.yml)
-[![PyPI](https://img.shields.io/pypi/v/env-guard)](https://pypi.org/project/env-guard/)
-[![Python](https://img.shields.io/pypi/pyversions/env-guard)](https://pypi.org/project/env-guard/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 **Validate, type, and load application environment variables at startup—and keep `.env.example` in sync with a declarative schema.** `env-guard` has no runtime dependencies and targets Python 3.10+.
@@ -22,7 +20,7 @@ Supported types are `str`, `int`, `float`, `bool`, `url`, `port`, `json`, `list`
 ## Install
 
 ```shell
-pip install env-guard
+python -m pip install git+https://github.com/LukasESO/env-guard.git
 ```
 
 ## Python API
@@ -102,7 +100,7 @@ Create a release tag before using it as `rev`, or pin the commit SHA. The hook i
 
 ```yaml
 - name: Install env-guard
-  run: python -m pip install env-guard
+  run: python -m pip install git+https://github.com/LukasESO/env-guard.git
 - name: Check environment example
   run: env-guard check-example --schema env.schema.toml --example .env.example
 ```
