@@ -34,6 +34,11 @@ classifiers = [
   "Typing :: Typed",
 ]
 
+[project.urls]
+Homepage = "https://github.com/LukasESO/env-guard"
+Repository = "https://github.com/LukasESO/env-guard"
+Issues = "https://github.com/LukasESO/env-guard/issues"
+
 [project.optional-dependencies]
 dev = ["pytest>=8", "ruff>=0.5"]
 
