@@ -1,0 +1,6 @@
+- id: env-guard-check-example
+  name: Check .env.example matches env schema
+  entry: env-guard check-example
+  language: python
+  additional_dependencies: []
+  pass_filenames: false
